@@ -1,0 +1,13 @@
+{
+    "job_name": "log-report-nop",
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "."
+        }
+    ]
+}
